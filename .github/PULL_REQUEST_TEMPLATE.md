@@ -1,18 +1,17 @@
 ## Description
 
-<!-- a summary of the changes introduced by this PR and the motivation behind them -->
+<!-- What changes, and why. -->
 
 ## Screenshots
 
-<!-- (optional) when applicable, please include some screenshots or gifs that illustrate the changes -->
+<!-- Optional: before/after screenshots of any visible change. -->
 
 ## Checklist
 
-- [ ] :green_book: all commit messages follow the [conventional commits](https://conventionalcommits.org/) standard
-- [ ] :arrow_left: changes are compatible with RTL direction
-- [ ] :wheelchair: Changes to the UI are [tested for accessibility](./../README.md#accessibility-testing) and compliant with [WCAG 2.1](https://www.w3.org/TR/WCAG21/).
-- [ ] :memo: changes are tested in Chrome, Firefox, Safari and Edge
-- [ ] :iphone: changes are responsive and tested in mobile
-- [ ] :+1: PR is approved by @zendesk/vikings
-
-<!-- More info about the contribution process can be found at https://github.com/zendesk/copenhagen_theme#contributing -->
+- [ ] Commit messages follow [conventional commits](https://conventionalcommits.org/)
+- [ ] Tested in the local preview (`yarn start`) against the HERE Security Help Center
+- [ ] Checked as an end user outside Guide preview mode (signed in, with the access tag)
+- [ ] Responsive: checked on desktop and mobile widths
+- [ ] Accessible: keyboard navigation and colour contrast checked ([WCAG 2.1](https://www.w3.org/TR/WCAG21/))
+- [ ] Production build run (`yarn build`) before committing, so `assets/` holds production bundles
+- [ ] Approved by two reviewers with write access to this repository

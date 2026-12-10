@@ -1,10 +1,3 @@
-* @zendesk/vikings
-
-# LOCALIZATION
-**/translations/en-us.yml   @zendesk/localization
-translations.yml            @zendesk/localization
-
-# SERVICE_CATALOG
-src/modules/service-catalog       @zendesk/butlers
-templates/service_page.hbs        @zendesk/butlers
-templates/service_list_page.hbs   @zendesk/butlers
+# Code owners for the HERE Security Help Center theme (openfin/ZD-Security-KB).
+# Owners must have write access to this repository.
+* @TonyBarkell
